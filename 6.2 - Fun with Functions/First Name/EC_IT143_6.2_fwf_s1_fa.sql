@@ -1,0 +1,2 @@
+-- Step 1: Start with a question
+-- Q: How do I extract the first name from the contact name?

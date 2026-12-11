@@ -1,0 +1,3 @@
+-- Step 2: Begin creating an answer
+-- A: I need to find the first space in the contact name
+-- and extract the characters before that space.
